@@ -4,6 +4,8 @@
 
 Configuración probada en un BYINTEK U14 Pro con Android 11, firmware V6.01.04-181351 y chip MT5889, desde Windows con scrcpy 4.1.
 
+**Versión 1.1.** El script permite una conexión por sesión de Windows. Al ejecutarlo de nuevo, intenta activar la ventana existente. El intento de conexión ADB tiene un límite de 9 segundos. Si scrcpy no abre una ventana en 15 segundos, el script cierra la copia que inició. Cierra la sesión antes de cambiar la IP.
+
 ## Activar ADB en el proyector
 
 1. Descarga el APK de **Activity Launcher 2.5.1** y guárdalo como `/APK/activity.apk` en una memoria USB. [Descarga en F-Droid](https://f-droid.org/packages/de.szalkowski.activitylauncher/)

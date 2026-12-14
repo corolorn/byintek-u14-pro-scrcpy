@@ -12,6 +12,8 @@ Mirror the projector on your PC and use your mouse and keyboard. Audio stays on 
 
 This is a community guide for one tested configuration. Other firmware may behave differently. Use a trusted private network and keep port 5555 off the public internet.
 
+**Launcher 1.1** allows one session per Windows user session. Running it again tries to focus the existing window. The ADB connection attempt times out after 9 seconds. If scrcpy never opens a window, the launcher stops its own copy after 15 seconds. Close the current session before changing the IP.
+
 ## 1. Find Android settings
 
 If you can already open **Developer options**, skip to step 2.

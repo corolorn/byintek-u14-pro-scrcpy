@@ -4,6 +4,8 @@
 
 实测环境为 BYINTEK U14 Pro（MT5889）、Android 11、固件 `V6.01.04-181351` 和 Windows 版 scrcpy 4.1。投影仪与电脑连接到同一受信任的私人局域网。
 
+**启动脚本 1.1** 在每个 Windows 会话中只允许一个连接。再次运行会尝试激活现有窗口。ADB 连接超时为 9 秒。如果 scrcpy 在 15 秒内没有打开窗口，脚本会结束自己启动的 scrcpy 进程。更改 IP 地址前，请先关闭当前连接。
+
 ## 在投影仪上开启 USB 调试
 
 1. 从 [F-Droid](https://f-droid.org/packages/de.szalkowski.activitylauncher/) 下载 Activity Launcher **2.5.1** 的 APK。在 U 盘根目录新建 `APK` 文件夹，将安装包重命名为 `activity.apk`，存为 `/APK/activity.apk`。
